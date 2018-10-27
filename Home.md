@@ -1,4 +1,7 @@
-THEME
+Installation
+============
+
+Theme
 -----
 
 - Download latest theme release
@@ -15,8 +18,8 @@ THEME
 
 - Paste "Emulga Box" folder
 
-SPLASHSCREEN
------------
+Splashscreen
+------------
 
 - Login to your Recalbox using WinSCP (https://git.io/fx9f8)
 
@@ -29,6 +32,12 @@ SPLASHSCREEN
 - Copy all the files in "splash" folder
 
 - Paste all the files in "RECALBOX/recalbox/system/ressources/splash" folder
+
+- Access Recalbox Manager using your Recalbox IP address in a web browser
+
+- Edit "recalbox.conf" to the length of your choice
+
+OUTDATED METHOD :
 
 - Go to root "/" using the breadcrumb path
 
